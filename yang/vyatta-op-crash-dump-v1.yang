@@ -14,7 +14,7 @@ module vyatta-op-crash-dump-v1 {
 	import vyatta-op-delete-v1 {
 		prefix delete;
 	}
-	import vyatta-op-delete-system-v1 {
+	import openfactory-op-delete-system-v1 {
 		prefix delete-sys;
 	}
 
